@@ -18,8 +18,8 @@
 <table>
   <tr>
     <td width="55%" valign="middle">
-      <a href="https://www.youtube.com/watch?v=XPN4BFq7l-c">
-        <img src="https://img.youtube.com/vi/XPN4BFq7l-c/maxresdefault.jpg" alt="Watch the OdoKeep product demo" width="100%" />
+      <a href="https://www.youtube.com/watch?v=vMoRlTZ3CBU">
+        <img src="https://img.youtube.com/vi/vMoRlTZ3CBU/maxresdefault.jpg" alt="Watch the OdoKeep product demo" width="100%" />
       </a>
     </td>
     <td width="45%" valign="top">
